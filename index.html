@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prachi Gour — Frontend React Developer</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-trail" id="cursorTrail"></div>
+
+    <canvas id="flower-canvas"></canvas>
+
+    <!-- NAV -->
+    <nav>
+        <div class="nav-logo">P.G.</div>
+        <ul class="nav-links">
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="hero-eyebrow">Frontend React Developer</p>
+            <h1 class="hero-name">
+                Prachi<br /><span>Gour</span>
+            </h1>
+            <p class="hero-title">Crafting Responsive &amp; Performant Web Experiences</p>
+            <p class="hero-summary">
+                Frontend Engineer with 3+ years of experience building scalable UI systems with React.js, TypeScript,
+                and modern JavaScript. Passionate about performance, clean code, and delightful interfaces.
+            </p>
+            <div class="hero-cta">
+                <a href="#experience" class="btn-primary">View Experience</a>
+                <a href="#contact" class="btn-outline">Let's Connect</a>
+            </div>
+        </div>
+        <div class="hero-contact-info">
+            <!-- <a href="tel:+918770924607">+91 8770924607</a>
+            <a href="mailto:prachi.gour602@gmail.com">prachi.gour602@gmail.com</a> -->
+            <!-- <a href="#">Indore, India</a> -->
+        </div>
+    </section>
+
+    <div class="section-line"></div>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+        <div class="section-header">
+            <p class="section-number">01 — Journey</p>
+            <h2 class="section-title">Where I've <em>Bloomed</em></h2>
+        </div>
+        <div class="experience">
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="exp-card">
+                        <div class="exp-header">
+                            <div class="exp-company">Bestpeers Infosystem Pvt. Ltd.</div>
+                            <div class="exp-role">Associate Software Engineer — Frontend React Developer</div>
+                            <div class="exp-period">May 2023 – Aug 2025 · Indore, India</div>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Delivered 20+ UI features by building reusable components using React.js, TypeScript,
+                                Redux Toolkit, and ES6+, measurably improving user engagement and reducing defects.</li>
+                            <li>Reduced application load time by 30% through code splitting, lazy loading, and Chrome
+                                DevTools performance audits.</li>
+                            <li>Improved UI responsiveness by minimizing re-renders via React lifecycle optimizations
+                                and Virtual DOM strategies.</li>
+                            <li>Managed async data flows with async/await, promises, and centralized state via Redux
+                                Toolkit and Context API.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="exp-card">
+                        <div class="exp-header">
+                            <div class="exp-company">Engineer Master Solutions Pvt. Ltd.</div>
+                            <div class="exp-role">React JS Developer</div>
+                            <div class="exp-period">Sep 2022 – Mar 2023 · Indore, India</div>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Built a CRM dashboard used by 3,000+ users with React.js, JavaScript ES6+, and Redux —
+                                improving reporting efficiency significantly.</li>
+                            <li>Increased feature delivery speed by 25% by creating reusable components and streamlining
+                                development workflows.</li>
+                            <li>Integrated RESTful APIs with structured async handling for stable, consistent data
+                                rendering.</li>
+                            <li>Debugged cross-browser layout and rendering issues to reduce UI inconsistencies across
+                                platforms.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="exp-card">
+                        <div class="exp-header">
+                            <div class="exp-company">Alcyone Technologies Pvt. Ltd.</div>
+                            <div class="exp-role">Trainee Software Developer</div>
+                            <div class="exp-period">Jan 2022 – Aug 2022 · Indore, India</div>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Developed dynamic UI modules for a production SPA using React Hooks and ES6 features.
+                            </li>
+                            <li>Reduced invalid form submissions by 40% using Formik and Yup schema validation.</li>
+                            <li>Optimized component lifecycle handling to improve data accuracy and UI responsiveness.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="exp-card">
+                        <div class="exp-header">
+                            <div class="exp-company">SSI Digital Academy</div>
+                            <div class="exp-role">Full Stack Web Development Intern</div>
+                            <div class="exp-period">Feb 2021 – Jul 2021 · Indore, India</div>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>Built frontend modules for a Payroll Management System using HTML, CSS, JavaScript, and
+                                jQuery.</li>
+                            <li>Developed backend data operations using PHP and MySQL for employee payroll processing.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="section-line"></div>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <div class="section-header">
+            <p class="section-number">02 — Toolkit</p>
+            <h2 class="section-title">What I <em>Cultivate</em></h2>
+        </div>
+        <div class="skills">
+            <div class="skills-grid">
+
+                <div class="skill-category">
+                    <div class="skill-cat-icon">🌸</div>
+                    <div class="skill-cat-name">Frontend Development</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-rose">React.js (16.8+ Hooks)</span>
+                        <span class="skill-tag tag-rose">JavaScript ES6+</span>
+                        <span class="skill-tag tag-rose">TypeScript</span>
+                        <span class="skill-tag tag-rose">HTML5</span>
+                        <span class="skill-tag tag-rose">CSS3</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-cat-icon">🎨</div>
+                    <div class="skill-cat-name">UI & Styling</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-lavender">Responsive Design</span>
+                        <span class="skill-tag tag-lavender">Flexbox</span>
+                        <span class="skill-tag tag-lavender">CSS Grid</span>
+                        <span class="skill-tag tag-lavender">Material UI</span>
+                        <span class="skill-tag tag-lavender">Tailwind CSS</span>
+                        <span class="skill-tag tag-lavender">Bootstrap</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-cat-icon">⚙️</div>
+                    <div class="skill-cat-name">State Management</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-sage">Redux</span>
+                        <span class="skill-tag tag-sage">Redux Toolkit</span>
+                        <span class="skill-tag tag-sage">Context API</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-cat-icon">🔗</div>
+                    <div class="skill-cat-name">API & Integration</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-gold">REST APIs</span>
+                        <span class="skill-tag tag-gold">Axios</span>
+                        <span class="skill-tag tag-gold">Async JavaScript</span>
+                        <span class="skill-tag tag-gold">Error Handling</span>
+                        <span class="skill-tag tag-gold">Firebase</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-cat-icon">🛠️</div>
+                    <div class="skill-cat-name">Tools & Workflow</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-rose">Git</span>
+                        <span class="skill-tag tag-rose">CI/CD Pipelines</span>
+                        <span class="skill-tag tag-rose">Agile Scrum</span>
+                        <span class="skill-tag tag-rose">Vite</span>
+                        <span class="skill-tag tag-rose">Vercel</span>
+                        <span class="skill-tag tag-rose">Npm</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="skill-cat-icon">📱</div>
+                    <div class="skill-cat-name">Mobile & Testing</div>
+                    <div class="skill-tags">
+                        <span class="skill-tag tag-lavender">React Native</span>
+                        <span class="skill-tag tag-lavender">React Navigation</span>
+                        <span class="skill-tag tag-lavender">Formik</span>
+                        <span class="skill-tag tag-lavender">Yup</span>
+                        <span class="skill-tag tag-lavender">Chrome DevTools</span>
+                        <span class="skill-tag tag-lavender">Babel</span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="section-line"></div>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="section-header">
+            <p class="section-number">03 — Work</p>
+            <h2 class="section-title">Things I've <em>Grown</em></h2>
+        </div>
+        <div class="projects">
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <div class="project-number">01</div>
+                    <div class="project-name">Pop-Probe</div>
+                    <div class="project-tagline">CRM Store Management Dashboard</div>
+                    <div class="project-desc">
+                        A scalable analytics dashboard for CRM reporting and business insights. Features type-safe state
+                        management with Redux Toolkit and TypeScript, and a reusable design-system component
+                        architecture.
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-pill">React.js</span>
+                        <span class="tech-pill">TypeScript</span>
+                        <span class="tech-pill">Redux Toolkit</span>
+                        <span class="tech-pill">Material UI</span>
+                        <span class="tech-pill">ApexCharts</span>
+                        <span class="tech-pill">Axios</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">02</div>
+                    <div class="project-name">Washassist</div>
+                    <div class="project-tagline">Car Services Web Application</div>
+                    <div class="project-desc">
+                        A responsive service booking platform with streamlined workflows for scheduling automotive
+                        services. Implements schema-based form validation reducing invalid submissions by 30%, with
+                        structured API error handling.
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-pill">React.js</span>
+                        <span class="tech-pill">TypeScript</span>
+                        <span class="tech-pill">Formik</span>
+                        <span class="tech-pill">Yup</span>
+                        <span class="tech-pill">Axios</span>
+                        <span class="tech-pill">Bootstrap</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-number">03</div>
+                    <div class="project-name">Pawzy</div>
+                    <div class="project-tagline">Pet Care Mobile Application</div>
+                    <div class="project-desc">
+                        A cross-platform mobile app built in React Native delivering a unified iOS and Android
+                        experience. Features real-time chat via Firebase Firestore, FCM push notifications, and a secure
+                        in-app payment gateway.
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-pill">React Native</span>
+                        <span class="tech-pill">TypeScript</span>
+                        <span class="tech-pill">Firebase</span>
+                        <span class="tech-pill">FCM</span>
+                        <span class="tech-pill">React Navigation</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="section-line"></div>
+
+    <!-- EDUCATION + CERT -->
+    <section id="extras">
+        <div class="section-header">
+            <p class="section-number">04 — Roots</p>
+            <h2 class="section-title">Education &amp; <em>Certifications</em></h2>
+        </div>
+        <div class="extras">
+            <div class="extras-grid">
+                <div class="extra-card">
+                    <div class="extra-icon">🎓</div>
+                    <div class="extra-title">B.Sc. in Computer Application</div>
+                    <div class="extra-subtitle">Sarojini Naidu Govt. Girls P.G. College, Bhopal</div>
+                    <div class="extra-detail">2016 – 2019</div>
+                </div>
+                <div class="extra-card">
+                    <div class="extra-icon">🏅</div>
+                    <div class="extra-title">Advanced React.js & UI Development</div>
+                    <div class="extra-subtitle">Namaste React Certification</div>
+                    <div class="extra-detail">March 2023</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-line"></div>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="contact">
+            <div class="contact-inner">
+                <h2 class="contact-title">Let's Build Something Beautiful</h2>
+                <p class="contact-subtitle">
+                    Open to exciting frontend opportunities. Whether it's a full-time role or an interesting
+                    collaboration - I'd love to hear from you.
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:prachi.gour602@gmail.com" class="contact-link">
+                        ✉️ prachi.gour602@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        Crafted with 🌸 by Prachi Gour &nbsp;·&nbsp; Frontend React Developer
+    </footer>
+</body>
+
+</html>
